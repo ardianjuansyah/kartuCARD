@@ -1,0 +1,99 @@
+<!-- =========================
+FILE: index.html
+========================= -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MUSIC -->
+<audio id="bg-music" loop>
+  <source src="msk.mp3" type="audio/mp3">
+</audio>
+
+<!-- FIREWORK -->
+<div class="fireworks"></div>
+
+
+<!-- PAGE 1 -->
+<section class="intro">
+
+  <h1 class="title">
+    Happy Birthday 💖
+  </h1>
+
+  <!-- GIFT -->
+<div class="gift-wrapper">
+
+  <div class="gift-box" onclick="openGift()">
+
+    <div class="gift-lid"></div>
+
+    <div class="gift-body"></div>
+
+    <div class="gift-ribbon"></div>
+
+    <div class="gift-bow"></div>
+
+    <!-- HEART -->
+  <div class="heart-container"></div>
+
+  </div>
+  
+</div>
+
+  <p class="click-text">
+    Klik kado untuk kejutan ✨
+  </p>
+
+</section>
+
+<!-- PAGE 2 -->
+<section class="surprise hidden" id="surprise">
+
+    
+
+  <div class="stars"></div>
+
+  <!-- FOTO KIRI -->
+<div class="photos left-photos">
+
+  <img src="Foto Dengan Pasangan.jpg" class="photo p1">
+  <img src="Foto Dengan Pasangan.jpg" class="photo p2">
+  <img src="Foto Dengan Pasangan.jpg" class="photo p3">
+
+</div>
+
+<!-- FOTO KANAN -->
+<div class="photos right-photos">
+
+  <img src="Foto Dengan Pasangan.jpg" class="photo p4">
+  <img src="Foto Dengan Pasangan.jpg" class="photo p5">
+
+</div>
+
+  <button class="back-btn" onclick="goBack()">
+  ⬅ Kembali
+</button>
+
+  <!-- CARD -->
+  <div class="message-card">
+
+    <h1 id="typing-title"></h1>
+
+    <p id="typing-text"></p>
+
+  </div>
+
+</section>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
